@@ -46,6 +46,7 @@ String platformControlKey(TargetPlatform platform, String key) {
     case TargetPlatform.android:
     case TargetPlatform.iOS:
     case TargetPlatform.fuchsia:
+    case TargetPlatform.ohos:
       return '';
     case TargetPlatform.linux:
     case TargetPlatform.windows:
@@ -61,6 +62,7 @@ bool isDesktop(TargetPlatform platform) {
     case TargetPlatform.android:
     case TargetPlatform.iOS:
     case TargetPlatform.fuchsia:
+    case TargetPlatform.ohos:
       return false;
     case TargetPlatform.linux:
     case TargetPlatform.windows:
